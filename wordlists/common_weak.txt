@@ -1,3 +1,4 @@
+huacep
 password
 123456
 123456789
@@ -10,9 +11,7 @@ qwerty
 111111
 1234567
 123123
-1234
 1234567890
-000000
 123
 123456a
 abc123
@@ -33,14 +32,6 @@ welcome
 123456789abc
 123456qwe
 1qaz2wsx
-123456789987654321
-121212
-iloveyou
-monkey
-dragon
-baseball
-football
-shadow
 sunshine
 master
 123456789012
